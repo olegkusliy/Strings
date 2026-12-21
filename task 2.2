@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter text");
+        String textInput = sc.nextLine();
+
+        textInput = textInput.toLowerCase();
+
+        String check = "";
+        for (int i = 1; i < textInput.length(); i++) {
+            String prefix = textInput.substring(0, i);
+            if (textInput.endsWith(prefix)) {
+                check = prefix;
+            }
+        }
+        System.out.println(check);
+    }
+}
+
