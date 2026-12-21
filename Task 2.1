@@ -11,9 +11,10 @@ public class Main
         String textInput = sc.nextLine();
         System.out.println(textInput);
 
+        textInput = textInput.toLowerCase();
 
         for (int i = 0; i < textInput.length(); i++){
-            if (textInput.charAt(i) == 'a'|| textInput.charAt(i) == 'e' || textInput.charAt(i) == 'i' || textInput.charAt(i) == 'o' || textInput.charAt(i) == 'u' || textInput.charAt(i) == 'y' || textInput.charAt(i) == 'A' || textInput.charAt(i) == 'E' || textInput.charAt(i) == 'I' || textInput.charAt(i) == 'U' || textInput.charAt(i) == 'Y' || textInput.charAt(i) == 'O') {
+            if (textInput.charAt(i) == 'a'|| textInput.charAt(i) == 'e' || textInput.charAt(i) == 'i' || textInput.charAt(i) == 'o' || textInput.charAt(i) == 'u' || textInput.charAt(i) == 'y' ) {
                 count = count + 1;
             }
         }
