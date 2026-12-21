@@ -1,0 +1,29 @@
+import java.util.Scanner;
+import java.util.Arrays;
+public class Main
+{
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter text");
+        String textInput = sc.nextLine();
+        System.out.println(textInput);
+
+        char[] symbolsArray = textInput.toCharArray();
+
+        for (char s = 'a'; s <= 'z'; s++) {
+            int count = 0;
+            for (int i = 0; i < symbolsArray.length; i++){
+                if (symbolsArray[i] == s) {
+                    count = count + 1;
+                }
+            }
+            if (count > 0) {
+                System.out.println(s + " " + count);
+            }
+        }
+        }
+        }
+
+
