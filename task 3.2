@@ -1,0 +1,25 @@
+public class Main {
+    public static void main(String[] args) {
+
+        StringBuilder sb = new StringBuilder();
+        String count = "";
+        String text = "A4G1C3T2A3C1";
+        char checkSymbol = text.charAt(0);
+
+        for (int i = 1; i<text.length(); i++) {
+            char s = text.charAt(i);
+            if (s >= '0' && s <= '9'){
+               count = count + s;
+            } else {
+                sb.repeat(checkSymbol, Integer.valueOf(count));
+                checkSymbol =s;
+                count = "";
+            }
+        }
+        sb.repeat(checkSymbol, Integer.valueOf(count));
+        String result = sb.toString();
+        System.out.println(result);
+
+    }
+}
+
