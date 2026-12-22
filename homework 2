@@ -1,0 +1,21 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+
+       Scanner sc = new Scanner(System.in);
+       System.out.println("Enter atlease 2 words");
+       String input = sc.nextLine();
+
+
+       String[] separateWords = input.split("[ ]");
+       String wordLength = separateWords[0];
+
+        for (String word: separateWords){
+           if (wordLength.length() < word.length())  {
+               wordLength = word;
+            }
+        }
+        System.out.println(wordLength);
+    }
+}
+
