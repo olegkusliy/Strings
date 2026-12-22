@@ -1,0 +1,23 @@
+public class Main {
+    public static void main(String[] args) {
+
+        StringBuilder sb = new StringBuilder();
+        int count = 1;
+        String text = "AAAAGCCCTTAAAC";
+        char checkSymbol = text.charAt(0);
+
+        for (int i = 1; i<text.length(); i++) {
+            char s = text.charAt(i);
+            if (checkSymbol != s){
+               sb.append(checkSymbol).append(count);
+               checkSymbol = s;
+               count = 1;
+            } else {
+                count = count + 1;
+            }
+        }
+     sb.append(checkSymbol).append(count);
+        String result = sb.toString();
+        System.out.println(result);
+    }
+}
